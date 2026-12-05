@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hema Edits - Photo and Video Editing Portfolio">
+  <title>Hema Edits | Creative Portfolio</title>
+  <style>
+    :root { color-scheme: dark; --bg:#100d1c; --panel:#1c1730; --accent:#b79cff; --text:#f6f2ff; --muted:#c4bad8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial, sans-serif; background:linear-gradient(145deg,#100d1c,#21153b); color:var(--text); line-height:1.6; }
+    header { padding:22px 7%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #ffffff20; }
+    .brand { font-size:1.5rem; font-weight:800; letter-spacing:1px; color:var(--accent); }
+    nav a { color:var(--text); text-decoration:none; margin-left:18px; font-size:.95rem; }
+    main { max-width:1050px; margin:auto; padding:55px 22px; }
+    .hero { padding:55px 28px; border-radius:24px; background:linear-gradient(120deg,#30204f,#1b1830); text-align:center; }
+    .tag { color:var(--accent); text-transform:uppercase; letter-spacing:3px; font-size:.8rem; }
+    h1 { font-size:clamp(2.5rem,8vw,4.8rem); line-height:1.1; margin:12px 0; }
+    h2 { color:var(--accent); margin-top:0; }
+    .intro { max-width:650px; margin:15px auto 0; color:var(--muted); }
+    section { margin-top:34px; padding:28px; border-radius:20px; background:var(--panel); border:1px solid #ffffff15; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+    .card { padding:20px; background:#ffffff09; border:1px solid #ffffff16; border-radius:15px; }
+    .card h3 { margin-top:0; color:#e4d8ff; }
+    .contact a { color:var(--accent); }
+    footer { text-align:center; padding:25px; color:var(--muted); font-size:.9rem; }
+    @media(max-width:600px) { header { display:block; text-align:center; } nav { margin-top:10px; } nav a { margin:0 7px; } main { padding:28px 14px; } .hero { padding:40px 18px; } section { padding:22px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">HEMA EDITS</div>
+    <nav><a href="#about">About</a><a href="#work">Services</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="tag">Creative Editing Portfolio</div>
+      <h1>Hema Edits</h1>
+      <p class="intro">Photo editing • Video editing • Telugu short films</p>
+    </div>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hi, I'm <strong>Velpula Srinu</strong>. Welcome to Hema Edits, my creative portfolio. I enjoy visual storytelling, photo editing, video editing and Telugu short-film projects.</p>
+    </section>
+    <section id="work">
+      <h2>What I Do</h2>
+      <div class="cards">
+        <div class="card"><h3>Photo Editing</h3><p>Creative photo edits, retouching and visual designs.</p></div>
+        <div class="card"><h3>Video Editing</h3><p>Reels, short videos, transitions and storytelling edits.</p></div>
+        <div class="card"><h3>Short Films</h3><p>Telugu story ideas and short-film creative projects.</p></div>
+      </div>
+    </section>
+    <section>
+      <h2>Skills & Tools</h2>
+      <p>Adobe Premiere Pro • Adobe After Effects • Creative storytelling</p>
+      <p><em>Portfolio projects will be added here as they are ready.</em></p>
+    </section>
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Interested in a creative project? Contact me at: <strong>Add your contact email or social profile here</strong></p>
+    </section>
+  </main>
+  <footer>© 2026 Hema Edits · Velpula Srinu</footer>
+</body>
+</html>
